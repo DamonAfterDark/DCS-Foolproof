@@ -1,0 +1,41 @@
+DCS Foolproof
+Community License and Attribution
+
+Original Developer: W O L F of Wintersebb (WolfWare)
+Project Maintainer: Damon After Dark
+
+Acknowledgment
+
+DCS Foolproof is an unofficial, community-maintained continuation of the original DCS plugin, developed by W O L F of Wintersebb and maintained by Damon After Dark.
+
+This project exists to preserve the original developer's work, improve compatibility with modern Asheron's Call clients, expand functionality, and ensure that this valuable tool remains useful to the Asheron's Call community.
+
+Full credit and recognition are given to the original developer for creating DCS and for his contributions to the Asheron's Call community.
+
+Permissions
+
+Permission is freely granted, to the extent of the rights held by the DCS Foolproof contributors, to use, copy, modify, improve, and redistribute their contributions to DCS Foolproof, subject to the following conditions:
+
+- Credit to the original developer and subsequent contributors must be preserved.
+- This license and attribution notice must accompany redistributed contributions.
+- Modified releases must not misrepresent themselves as official releases from the original developer.
+
+No additional restrictions are imposed by this agreement on the choice of compatible game client, emulator, server, or plugin framework. No payment, donation, or prior approval is required to use or improve the Foolproof-specific contributions.
+
+The original DCS code and other third-party materials retain their respective ownership and applicable licensing terms. This agreement does not grant rights beyond those held by the DCS Foolproof contributors.
+
+Community Development
+
+DCS Foolproof is intended to encourage continued development, collaboration, preservation, and innovation within the Asheron's Call community.
+
+Users are encouraged to report bugs, suggest improvements, and contribute enhancements so that the project may continue to evolve.
+
+Disclaimer
+
+DCS Foolproof is provided "as is," without warranty of any kind, express or implied, including warranties of merchantability, fitness for a particular purpose, or noninfringement.
+
+To the extent permitted by law, the original developer and subsequent contributors shall not be held liable for damages, data loss, compatibility issues, or other consequences arising from the use or inability to use the software.
+
+DCS Foolproof is an independent community project and is not endorsed by or affiliated with the original DCS developer, Turbine, Microsoft, Decal, or AC:Unreal.
+
+Preserving the past. Improving the present. Supporting the future of Asheron's Call.
